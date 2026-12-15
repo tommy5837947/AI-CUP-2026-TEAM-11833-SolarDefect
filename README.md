@@ -3,6 +3,8 @@
 - **競賽成績**：Private Leaderboard **`0.8852234`（第 20 / 368 名，前 5.43%）**／Public Leaderboard **`0.8815613`（第 84 / 368 名）**
 - **模型版本**：`v8`（Wave-5 Super Multi-Modal Ensemble）
 - **隊伍／作者**：`TEAM_11833` / 劉紘麟（國立暨南國際大學資訊工程學系）｜指導教授：周信宏 教授
+- **GitHub 公開程式碼儲存庫**：https://github.com/tommy5837947/AI-CUP-2026-TEAM-11833-SolarDefect
+- **Google Drive 公開權重與完整打包資料夾**：https://drive.google.com/drive/folders/1Bg547FhHFL8KxJ5OzXxDZOFF4R3e7Ayj
 
 ---
 
