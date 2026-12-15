@@ -1,0 +1,1 @@
+"""Competition-safe local audit and scoring helpers."""

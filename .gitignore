@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.pt
+*.pth
+*.safetensors
+*.tar
+*.zip
+.DS_Store
+Thumbs.db

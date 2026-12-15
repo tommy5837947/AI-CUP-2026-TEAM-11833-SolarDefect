@@ -1,0 +1,16 @@
+# AI CUP 2026 TEAM_11833 (CPGicecream) Runtime Dependencies
+# Verified on Python 3.12.3 + CUDA 12.8 + NVIDIA RTX 4090 (24 GB)
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.4.178
+opencv-python-headless==5.0.0
+scipy==1.18.1
+shapely==2.1.2
+numpy==2.2.6
+pillow==12.3.0
+transformers>=4.49.0
+accelerate>=1.0.0
+safetensors>=0.4.5
+scikit-learn>=1.5.0
+pandas>=2.2.0
+tqdm>=4.66.0
